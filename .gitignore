@@ -1,0 +1,5 @@
+# Clasp files
+.clasp.json
+node_modules/
+# Credentials
+creds.json
