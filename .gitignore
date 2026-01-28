@@ -1,5 +1,8 @@
-# Clasp files
+# Google Apps Script / Clasp
 .clasp.json
 node_modules/
-# Credentials
 creds.json
+
+# OS files
+.DS_Store
+Thumbs.db

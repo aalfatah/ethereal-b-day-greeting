@@ -1,6 +1,8 @@
-# Ethereal Birthday Greeting 🎂
+# 💖 Ethereal Birthday Greeting 🎂
 
-# 💖 Special Birthday Surprise Web App
+![Status](https://img.shields.io/badge/status-active-success)
+![Platform](https://img.shields.io/badge/platform-Google%20Apps%20Script-blue)
+![iPhone](https://img.shields.io/badge/optimized-iPhone%20pink)
 
 A magical, interactive web application built with **Google Apps Script**, **Three.js**, and **GSAP**. Designed to celebrate a special birthday on January 28, 2026.
 
@@ -17,7 +19,12 @@ A magical, interactive web application built with **Google Apps Script**, **Thre
 - **Graphics**: Three.js (3D Rendering).
 - **Workflow**: Clasp (Command Line Apps Script Projects).
 
-## 📂 Project Structure
-- `Code.gs`: Server-side logic to serve the HTML.
-- `index.html`: The core UI/UX and animation logic.
-- `appsscript.json`: Project manifest.
+```text
+.
+├── Code.gs             # Server-side script (menangani rendering HTML)
+├── index.html          # Core application HTML
+├── Javascript.html     # The Core UI/UX (CSS)
+├── Stylesheet.html     # The Core animation logic (Client-side JS)
+├── appsscript.json     # Project manifest (konfigurasi runtime)
+├── .clasp.json         # Konfigurasi integrasi lokal-ke-cloud
+└── .gitignore          # Daftar file yang tidak diunggah ke GitHub
